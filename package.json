@@ -1,0 +1,14 @@
+{
+  "name": "stations-unlisted",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A radio you tune through static to find twelve stations from places that never existed.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "node build.js",
+    "package": "node package.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1"
+  }
+}

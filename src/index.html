@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="{{SEARCH}}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{FONTS}}
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="wall">
+ <header><h1>Stations Unlisted</h1><p>{{INTRO}}</p></header>
+ <main class="set" id="set">
+  <div class="pane" id="pane"><canvas id="view" role="img" aria-label="The radio’s picture window, dark"></canvas><button id="start">Switch on</button><div id="over" aria-hidden="true"></div></div>
+  <div class="card"><div id="name">The set is off</div><p id="line" aria-live="polite">Switch it on, then turn the big dial slowly. Headphones are nice, but not needed.</p><div id="next"></div><div class="eye" id="eye" aria-hidden="true"></div></div>
+  <div id="scale" aria-hidden="true"><span id="marks"></span><div id="needle"></div></div>
+  <div class="controls">
+   <div class="side"><label for="vol">Volume<input id="vol" type="range" min="0" max="100" value="45"></label><button id="power" aria-pressed="false">Switch on</button></div>
+   <div id="dial" role="slider" tabindex="0" aria-label="Tuning dial" aria-valuemin="148" aria-valuemax="284"></div>
+   <div class="side"><div class="nudge"><button id="down" aria-label="Tune down a little">&minus;</button><button id="up" aria-label="Tune up a little">+</button></div><button id="fill" class="full">Fill the screen</button><button id="talk" class="lite" aria-pressed="true">Spoken voice: on</button></div>
+  </div>
+  <div class="full presets" id="presets" aria-label="Favourite stations"></div>
+ </main>
+</div>
+<section class="found"><h2 id="count"></h2><ul id="list"></ul></section>
+{{SECTIONS}}
+<footer><div>
+ <p>Every place, ship and forecast here is made up. Please don’t plan a voyage, or a picnic, around them.</p>
+ <p>The music, static and scenes are made by the radio as you listen. Spoken bulletins use a voice already on your device. If it doesn’t have one, the announcer murmurs and you can read along.</p>
+ <p>{{PRIVACY}}</p>
+</div></footer>
+{{SCRIPTS}}
+</body></html>

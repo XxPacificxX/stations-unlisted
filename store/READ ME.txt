@@ -1,0 +1,24 @@
+STATIONS UNLISTED
+
+To play: unzip the whole folder, then open "Stations Unlisted" (Stations Unlisted.exe).
+Turn the big dial slowly. Drag it round, use the mouse wheel, or use the arrow keys.
+
+If Windows shows a blue "Windows protected your PC" message, it is because this
+is a small new release without a paid signing certificate. Only continue if you
+got the download from our store page. Choose "More info", then "Run anyway".
+
+It keeps playing when minimised. Keys 1 to 6 pick your favourites. Esc leaves
+the full-screen picture.
+
+Every place, ship and forecast is made up. Please do not plan a voyage around them.
+
+PRIVACY
+Stations Unlisted has no accounts, adverts or tracking, and it blocks its own access
+to the internet. What you find is saved on your computer only.
+
+CREDITS
+The licences folder covers the two typefaces: Federo, by Olexa M. Volochay
+(Cyreal), and Atkinson Hyperlegible, by the Braille Institute of America. Both
+use the SIL Open Font License. The app runs on Electron and Chromium, whose
+licences are in LICENSE and LICENSES.chromium.html.
+Code, words, pictures and music patterns were made with the help of AI (Claude).

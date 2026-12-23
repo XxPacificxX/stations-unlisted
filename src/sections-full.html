@@ -1,0 +1,13 @@
+<section class="more"><div class="pair">
+ <div><h2>Settings</h2>
+  <div class="mix"><label for="music">Music<input id="music" type="range" min="0" max="150" value="100"></label>
+  <label for="voice">Announcers<input id="voice" type="range" min="0" max="150" value="100"></label>
+  <label for="static">Static<input id="static" type="range" min="0" max="150" value="100"></label></div>
+  <div class="row"><button id="talk2" aria-pressed="true">Spoken voice: on</button><button id="lamp" aria-pressed="false">Turn the lamp down</button>
+  <label for="sleep">Sleep timer <select id="sleep"><option value="0">Off</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="90">90 minutes</option></select></label></div>
+  <p id="sleeping" aria-live="polite"></p>
+  <div class="row"><button id="wipe">Forget everything I’ve found</button></div>
+ </div>
+ <div><h2 id="hcount"></h2><ul id="hidden"></ul></div>
+</div></section>
+<section class="log"><div><h2 id="scount"></h2><p>A ship is logged when you hear its name in the shipping news.</p><ul id="ships"></ul></div></section>
